@@ -1,0 +1,12 @@
+{
+  "name": "rivm-noro-typing",
+  "version": "1.0.0",
+  "description": "Automated norovirus subtyping via RIVM MPF Typing Tool",
+  "type": "module",
+  "bin": {
+    "noro-type": "./cli.js"
+  },
+  "dependencies": {
+    "playwright": "^1.61.1"
+  }
+}
